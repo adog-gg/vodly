@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ttvadrianf23/vodly/releases/latest"><img src="https://img.shields.io/github/v/release/ttvadrianf23/vodly?label=Download%20for%20Windows&style=for-the-badge&color=ffb454&labelColor=05070e" alt="Download for Windows"></a>
+  <a href="https://github.com/adog-gg/vodly/releases/latest"><img src="https://img.shields.io/github/v/release/adog-gg/vodly?label=Download%20for%20Windows&style=for-the-badge&color=ffb454&labelColor=05070e" alt="Download for Windows"></a>
 </p>
 
 <p align="center"><img src="docs/demo.gif" alt="VODLY finding highlights and making a vertical clip with subtitles" width="300"></p>
@@ -59,7 +59,7 @@
 
 ## Install
 
-1. Download **`VODLY-Setup-<version>.exe`** from the [latest release](https://github.com/ttvadrianf23/vodly/releases/latest).
+1. Download **`VODLY-Setup-<version>.exe`** from the [latest release](https://github.com/adog-gg/vodly/releases/latest).
 2. Open it. Windows may show **"Windows protected your PC"**, because VODLY is new and not yet signed. Click **More info**, then **Run anyway**.
 3. The first time VODLY opens, it downloads its AI files once: about 2.4 GB, or about 3.7 GB with an NVIDIA graphics card. After that it works offline.
 
@@ -75,6 +75,6 @@ Everything happens on your own PC. Your recordings, voices and clips are never u
 
 ## Questions and bugs
 
-Found a bug or have an idea? [Open an issue](https://github.com/ttvadrianf23/vodly/issues).
+Found a bug or have an idea? [Open an issue](https://github.com/adog-gg/vodly/issues).
 
 VODLY uses FFmpeg, Whisper, CLIP, WeSpeaker and PANNs. Their licences come with the app.
